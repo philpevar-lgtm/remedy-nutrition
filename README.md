@@ -6,7 +6,7 @@ Website for Remedy Nutrition, the private practice of Elena Pevar, RD. Plain HTM
 index.html            All page content (single page with section anchors)
 css/styles.css        Styles, palette, and responsive layout
 js/main.js            Mobile menu, scroll animations, booking embed resizing, contact form submission
-images/               Favicon and portrait placeholder
+images/               Favicon, Notrispace mark, and Elena's portrait
 ```
 
 ## Preview locally
@@ -21,7 +21,7 @@ Then open http://localhost:8000.
 
 Search `index.html` for `EDIT:` to find each placeholder.
 
-- [ ] **Photo** — replace `images/elena-placeholder.svg` with a portrait of Elena (portrait orientation, about 800×1000) and update the `src`.
+- [x] **Photo** — `images/elena.jpg` is Elena's portrait in the about section.
 - [ ] **Bio** — education, credentials, certifications, years in practice, a personal note.
 - [ ] **Services** — session lengths, package details, and pricing if desired.
 - [ ] **Specialties** — match to Elena's actual focus areas.
